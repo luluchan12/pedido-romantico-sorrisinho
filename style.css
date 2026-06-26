@@ -1,0 +1,470 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    min-height:100vh;
+
+    overflow-x:hidden;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:linear-gradient(135deg,#ffb6c1,#ffc0cb,#ffe4e1);
+
+    background-size:300% 300%;
+
+    animation:fundo 10s ease infinite;
+
+    padding:20px;
+
+}
+
+@keyframes fundo{
+
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+
+}
+
+.page{
+
+    display:none;
+
+    width:100%;
+
+    min-height:100vh;
+
+    justify-content:center;
+
+    align-items:center;
+
+    position:absolute;
+
+    padding:20px;
+
+}
+
+.page.active{
+
+    display:flex;
+
+    animation:fade .6s ease;
+
+}
+
+@keyframes fade{
+
+from{
+
+opacity:0;
+transform:scale(.95);
+
+}
+
+to{
+
+opacity:1;
+transform:scale(1);
+
+}
+
+}
+
+.card{
+
+    width:min(95%,600px);
+
+    background:rgba(255,255,255,.35);
+
+    backdrop-filter:blur(18px);
+
+    -webkit-backdrop-filter:blur(18px);
+
+    border-radius:25px;
+
+    padding:40px;
+
+    text-align:center;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.18);
+
+    border:1px solid rgba(255,255,255,.3);
+
+}
+
+.card h1{
+
+    font-size:70px;
+
+    margin-bottom:15px;
+
+}
+
+.card h2{
+
+    font-family:'Dancing Script',cursive;
+
+    font-size:46px;
+
+    color:#d63384;
+
+    margin-bottom:20px;
+
+}
+
+.card p{
+
+    font-size:18px;
+
+    margin-bottom:25px;
+
+    color:#444;
+
+    line-height:1.6;
+
+}
+
+h3{
+
+    margin-bottom:20px;
+
+}
+
+input[type=range]{
+
+    width:100%;
+
+    margin:25px 0;
+
+    accent-color:#ff4d88;
+
+    cursor:pointer;
+
+}
+
+#loveValue{
+
+    font-size:34px;
+
+    font-weight:bold;
+
+    color:#ff0066;
+
+    margin-bottom:10px;
+
+}
+
+button{
+
+    border:none;
+
+    padding:15px 30px;
+
+    border-radius:40px;
+
+    cursor:pointer;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+    margin:10px;
+
+}
+
+#startBtn,
+#yes{
+
+    background:#ff4d88;
+
+    color:white;
+
+}
+
+#startBtn:hover,
+#yes:hover{
+
+    transform:translateY(-3px) scale(1.05);
+
+    box-shadow:0 10px 30px rgba(255,0,100,.35);
+
+}
+
+#no{
+
+    background:white;
+
+    color:#ff4d88;
+
+    border:2px solid #ff4d88;
+
+    position:relative;
+
+}
+
+.buttons{
+
+    margin-top:35px;
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+}
+
+form{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+
+    margin-top:25px;
+
+}
+
+input,
+textarea{
+
+    width:100%;
+
+    padding:15px;
+
+    border-radius:14px;
+
+    border:none;
+
+    outline:none;
+
+    font-size:16px;
+
+    transition:.3s;
+
+}
+
+input:focus,
+textarea:focus{
+
+    box-shadow:0 0 10px rgba(255,77,136,.4);
+
+}
+
+textarea{
+
+    height:120px;
+
+    resize:none;
+
+}
+
+.success{
+
+    margin-top:30px;
+
+    font-size:24px;
+
+    font-weight:bold;
+
+    color:#e91e63;
+
+    animation:pulse 1.3s infinite;
+
+}
+
+@keyframes pulse{
+
+50%{
+
+transform:scale(1.05);
+
+}
+
+}
+
+#hearts{
+
+    position:fixed;
+
+    left:0;
+
+    top:0;
+
+    width:100%;
+
+    height:100%;
+
+    overflow:hidden;
+
+    pointer-events:none;
+
+}
+
+.heart{
+
+    position:absolute;
+
+    font-size:25px;
+
+    animation:fall linear forwards;
+
+}
+
+@keyframes fall{
+
+0%{
+
+transform:translateY(-50px);
+
+opacity:1;
+
+}
+
+100%{
+
+transform:translateY(110vh);
+
+opacity:0;
+
+}
+
+}
+
+img{
+
+    max-width:100%;
+
+    height:auto;
+
+}
+
+/* Tablet */
+
+@media (max-width:768px){
+
+.card{
+
+    padding:30px;
+
+}
+
+.card h1{
+
+    font-size:60px;
+
+}
+
+.card h2{
+
+    font-size:38px;
+
+}
+
+.card p{
+
+    font-size:17px;
+
+}
+
+button{
+
+    width:100%;
+
+    max-width:300px;
+
+}
+
+.buttons{
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+}
+
+/* Celulares */
+
+@media (max-width:480px){
+
+body{
+
+    padding:15px;
+
+}
+
+.card{
+
+    padding:22px;
+
+    border-radius:20px;
+
+}
+
+.card h1{
+
+    font-size:52px;
+
+}
+
+.card h2{
+
+    font-size:30px;
+
+}
+
+.card p{
+
+    font-size:16px;
+
+}
+
+#loveValue{
+
+    font-size:28px;
+
+}
+
+button{
+
+    width:100%;
+
+    font-size:17px;
+
+    padding:14px;
+
+}
+
+input,
+textarea{
+
+    font-size:16px;
+
+    padding:14px;
+
+}
+
+.success{
+
+    font-size:20px;
+
+}
+
+}

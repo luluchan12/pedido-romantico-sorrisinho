@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>❤️ Sorrisinho uma pergunta...</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Fonte -->
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div id="hearts"></div>
+
+<!-- Música -->
+<audio id="music" loop>
+    <source src="assets/musica.mp3" type="audio/mp3">
+</audio>
+
+<!-- Tela 1 -->
+
+<section id="page1" class="page active">
+
+<div class="card">
+
+<h1>💖</h1>
+
+<h2>sorrisinho tenho uma pergunta...</h2>
+
+<p>
+Antes de responder...
+</p>
+
+<h3>
+Quanto você acredita estar apaixonada? ❤️
+</h3>
+
+<input
+type="range"
+id="loveSlider"
+min="0"
+max="100"
+value="50">
+
+<div id="loveValue">
+
+50%
+
+</div>
+
+<button id="startBtn">
+
+Descobrir ❤️
+
+</button>
+
+</div>
+
+</section>
+
+<!-- Tela 2 -->
+
+<section id="page2" class="page">
+
+<div class="card">
+
+<h1>🥹</h1>
+
+<h2>
+
+Quer sair comigo?
+
+</h2>
+
+<p>
+
+Prometo fazer desse dia um momento especial
+
+</p>
+
+<div class="buttons">
+
+<button id="yes">
+
+SIM ❤️
+
+</button>
+
+<button id="no">
+
+NÃO 🙈
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Tela 3 -->
+
+<section id="page3" class="page">
+
+<div class="card">
+
+<h1>💌</h1>
+
+<h2>
+
+Você acabou de fazer o marcellinho feliz!
+
+</h2>
+
+<form id="form">
+
+<input
+type="text"
+id="nome"
+placeholder="Seu nome"
+required>
+
+<input
+type="email"
+id="email"
+placeholder="Seu e-mail"
+required>
+
+<input
+type="date"
+id="data"
+required>
+
+<input
+type="time"
+id="hora"
+required>
+
+<input
+type="text"
+id="local"
+placeholder="Lugar que voce quer ir"
+required>
+
+<textarea
+id="mensagem"
+placeholder="Deixe uma mensagem ❤️"></textarea>
+
+<button type="submit" id="confirmarBtn">
+    Confirmar Encontro com o bonitao ❤️
+</button>
+
+</form>
+
+</div>
+
+</section>
+
+<!-- Tela 4 -->
+
+<section id="page4" class="page">
+
+<div class="card">
+
+<h1>❤️</h1>
+
+<h2>
+
+Encontro Confirmado!
+
+</h2>
+
+<p>
+
+Seu encontro foi registrado com sucesso.
+
+</p>
+
+<div class="success">
+
+💌
+
+Uma confirmação será enviada por e-mail.
+
+</div>
+
+</div>
+
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+<script src="script.js"></script>
+
+<script src="email.js"></script>
+
+</body>
+
+</html>
